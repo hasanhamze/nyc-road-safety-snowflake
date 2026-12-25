@@ -1,0 +1,6 @@
+# Only needed to run the Snowpark script or the tests on your own machine.
+# The download script uses the standard library only.
+snowflake-snowpark-python[pandas]>=1.20
+pandas>=2.0
+numpy>=1.24
+pytest>=8.0

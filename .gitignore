@@ -1,0 +1,19 @@
+# downloaded data (too large for git; re-create with scripts/download_collisions.py)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# credentials
+.env
+connections.toml
+.snowflake/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
